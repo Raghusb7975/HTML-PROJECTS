@@ -1,0 +1,73 @@
+<html>
+
+<head>
+    <title>
+        Registartion
+    </title>
+
+<body>
+    <h1> Course Registartion Form</h1><br>
+    <form>
+        <fieldset>
+            <legend style="color: red;">Personal Details</legend>
+            <table>
+                <tr>
+                    <td> <label style="color: blue;">First name </label></td>
+                    <td><input type="text" name="FN" placeholder="UPPERCASEONLY" size="15"></td>
+                </tr>
+                <tr>
+                    <td> <label style="color: blue;">Surname</label></td>
+                    <td><input type="text" name="SN" placeholder="UPPERCASEONLY" size="15"></td>
+                </tr>
+                <tr>
+                    <td> <label style="color: blue;">Mobile No</label></td>
+                    <td> <input type="tel" name="phone" placeholder="123-456-7898" size="15"></td>
+                </tr>
+                <tr>
+                    <td><label style="color: blue;">Email</label></td>
+                    <td> <input type="email" name="E" placeholder="xyz@123" size="15"></td>
+                </tr>
+                <tr>
+                    <td> <label style="color: blue;">Password</label></td>
+                    <td> <input type="password" size="15"></td>
+                </tr>
+                <tr>
+                    <td><label style="color: blue;">Confirm Password</label></td>
+                    <td> <input type="password" size="15"></td>
+                </tr>
+            </table>
+            <label style="color: blue;">DOB</label><input type="date" name="DOB"><br>
+            <label style="color: blue;">Gender</label><input type="radio" name="Gender" value="m">Male<input
+                type="radio" name="Gender" value="F">Feamal<input type="radio" name="Gender" value="C">custom<br>
+            <label style="color: blue;">Select Country</label>
+            <select name="Country">
+                <option value="I">India</option>
+                <option value="U">USA</option>
+                <option value="K">UK</option>
+            </select><br>
+            <label style="color: blue;"> Upload Recent Image</label><input type="file" name="pic"><br>
+            <input type="reset">
+        </fieldset>
+
+        <fieldset>
+            <legend style="color: red;">Course Details</legend>
+            <label style="color: blue;">Course</label>
+            <select name="cousere">
+                <option value="cs">Computer Science</option>
+                <option value="ec">Electronic engineering</option>
+                <option value="ee">Electrical engineering</option>
+
+            </select> <br>
+            <label style="color: blue;">Delivary mood</label>
+            <input type="checkbox" name="O">online<input type="checkbox" name="o">offline <br>
+
+            <label style="color: blue;">Comment</label>
+            <textarea></textarea>
+            <input type="submit">
+        </fieldset>
+    </form>
+</body>
+
+</head>
+
+</html>
